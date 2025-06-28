@@ -2,6 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/DFS_FloodFill/DFS_FloodFill.iml" filepath="$PROJECT_DIR$/DFS_FloodFill/DFS_FloodFill.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DFS_IslandPerimeter/DFS_IslandPerimeter.iml" filepath="$PROJECT_DIR$/DFS_IslandPerimeter/DFS_IslandPerimeter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DFS_MaxAreaOfIsland/DFS_MaxAreaOfIsland.iml" filepath="$PROJECT_DIR$/DFS_MaxAreaOfIsland/DFS_MaxAreaOfIsland.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DFS_NumberOfIslands/DFS_NumberOfIslands.iml" filepath="$PROJECT_DIR$/DFS_NumberOfIslands/DFS_NumberOfIslands.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DFS_WordSearch/DFS_WordSearch.iml" filepath="$PROJECT_DIR$/DFS_WordSearch/DFS_WordSearch.iml" />
       <module fileurl="file://$PROJECT_DIR$/ExecutorService/ExecutorService.iml" filepath="$PROJECT_DIR$/ExecutorService/ExecutorService.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/JavaProblems.iml" filepath="$PROJECT_DIR$/.idea/JavaProblems.iml" />
       <module fileurl="file://$PROJECT_DIR$/MultiThreadingCookWaitDemo/MultiThreadingCookWaitDemo.iml" filepath="$PROJECT_DIR$/MultiThreadingCookWaitDemo/MultiThreadingCookWaitDemo.iml" />
