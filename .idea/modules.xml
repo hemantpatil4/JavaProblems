@@ -11,6 +11,7 @@
       <module fileurl="file://$PROJECT_DIR$/.idea/JavaProblems.iml" filepath="$PROJECT_DIR$/.idea/JavaProblems.iml" />
       <module fileurl="file://$PROJECT_DIR$/MultiThreadingCookWaitDemo/MultiThreadingCookWaitDemo.iml" filepath="$PROJECT_DIR$/MultiThreadingCookWaitDemo/MultiThreadingCookWaitDemo.iml" />
       <module fileurl="file://$PROJECT_DIR$/PrimeNos/PrimeNos.iml" filepath="$PROJECT_DIR$/PrimeNos/PrimeNos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RegexBehaviour/RegexBehaviour.iml" filepath="$PROJECT_DIR$/RegexBehaviour/RegexBehaviour.iml" />
     </modules>
   </component>
 </project>
